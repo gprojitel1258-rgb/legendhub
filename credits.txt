@@ -1,0 +1,7 @@
+this web site and this script belongs to MEKSBOKS on youtube!!!
+if you want to contact me on telegram then this is my username @lolfasta 
+__________________________________________________________________________
+
+loadstring(game:HttpGet('https://pastebin.com/raw/AGxwbu9X'))()
+
+__________________________________________________________________________
